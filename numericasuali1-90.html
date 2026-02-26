@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Esercizio Numeri Casuali</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#88A7F2;
+    text-align: center;
+    padding:20px;
+}
+
+.container{
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+button{
+    background-color: #04AA6D;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Generatore Numeri Casuali</h1>
+
+<div class="container">
+
+<button onclick="genera()">1) Genera Math.random()</button>
+<button onclick="floorNumero()">2) Math.floor(numero)</button>
+<button onclick="unoNovanta()">3) Numero tra 1 e 90</button>
+
+<p id="risultato"></p>
+
+</div>
+
+<script>
+
+let numeroCasuale = 0;
+
+// 1) genera numero tra 0 e 1
+function genera(){
+    numeroCasuale = Math.random();
+    document.getElementById("risultato").innerHTML = numeroCasuale;
+}
+
+// 2) applica Math.floor al numero generato
+function floorNumero(){
+    document.getElementById("risultato").innerHTML =
+        Math.floor(numeroCasuale);
+}
+
+// 3) numero casuale tra 1 e 90
+function unoNovanta(){
+    document.getElementById("risultato").innerHTML =
+        Math.floor(Math.random() * 90) + 1;
+}
+
+</script>
+
+</body>
+</html>
